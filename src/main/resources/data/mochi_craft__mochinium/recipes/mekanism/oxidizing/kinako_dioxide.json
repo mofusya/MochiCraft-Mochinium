@@ -1,0 +1,12 @@
+{
+  "type": "mekanism:oxidizing",
+  "input": {
+    "ingredient": {
+      "item": "mochi_craft:kinako"
+    }
+  },
+  "output": {
+    "amount": 250,
+    "gas": "mochi_craft__mochinium:kinako_dioxide"
+  }
+}

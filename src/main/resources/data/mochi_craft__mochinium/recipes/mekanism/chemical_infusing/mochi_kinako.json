@@ -1,0 +1,15 @@
+{
+  "type": "mekanism:chemical_infusing",
+  "leftInput": {
+    "amount": 200,
+    "gas": "mochi_craft__mochinium:mochi_dioxide"
+  },
+  "rightInput": {
+    "amount": 200,
+    "gas": "mochi_craft__mochinium:kinako_dioxide"
+  },
+  "output": {
+    "amount": 400,
+    "gas": "mochi_craft__mochinium:mochi_kinako"
+  }
+}

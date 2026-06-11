@@ -1,0 +1,11 @@
+{
+  "type": "mekanism:enriching",
+  "input": {
+    "ingredient": {
+      "item": "mochi_craft:unpolished_rice"
+    }
+  },
+  "output": {
+    "item": "mochi_craft:rice"
+  }
+}

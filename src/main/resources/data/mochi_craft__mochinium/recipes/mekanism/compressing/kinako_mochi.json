@@ -1,0 +1,15 @@
+{
+  "type": "mekanism:compressing",
+  "chemicalInput": {
+    "amount": 1,
+    "gas": "mochi_craft__mochinium:mochi_kinako"
+  },
+  "itemInput": {
+    "ingredient": {
+      "item": "minecraft:sugar"
+    }
+  },
+  "output": {
+    "item": "mochi_craft:kinako_mochi"
+  }
+}

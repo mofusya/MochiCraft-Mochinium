@@ -1,0 +1,25 @@
+{
+  "type": "mekanism:reaction",
+  "duration": 60,
+  "energyRequired": 1000,
+  "fluidInput": {
+    "amount": 100,
+    "fluid": "mekanismgenerators:fusion_fuel"
+  },
+  "gasInput": {
+    "amount": 100,
+    "gas": "mochi_craft__mochinium:mochi"
+  },
+  "itemInput": {
+    "ingredient": {
+      "item": "mochi_craft:well_cooked_cut_mochi"
+    }
+  },
+  "itemOutput": {
+    "item": "mochi_craft:bit_of_mochi"
+  },
+  "gasOutput": {
+    "amount": 1,
+    "gas": "mochi_craft__mochinium:mochinium"
+  }
+}

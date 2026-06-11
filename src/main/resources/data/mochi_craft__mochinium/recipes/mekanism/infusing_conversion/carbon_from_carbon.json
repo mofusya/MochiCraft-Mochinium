@@ -1,0 +1,12 @@
+{
+  "type": "mekanism:infusion_conversion",
+  "input": {
+    "ingredient": {
+      "item": "mochi_craft:carbon"
+    }
+  },
+  "output": {
+    "amount": 640,
+    "infuse_type": "mekanism:carbon"
+  }
+}

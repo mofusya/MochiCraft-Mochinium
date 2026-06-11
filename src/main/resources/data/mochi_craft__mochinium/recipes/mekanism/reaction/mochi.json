@@ -1,0 +1,25 @@
+{
+  "type": "mekanism:reaction",
+  "duration": 60,
+  "energyRequired": 1000,
+  "fluidInput": {
+    "amount": 1000,
+    "tag": "forge:ethene"
+  },
+  "gasInput": {
+    "amount": 100,
+    "gas": "mekanism:hydrogen_chloride"
+  },
+  "itemInput": {
+    "ingredient": {
+      "item": "mochi_craft:mochi"
+    }
+  },
+  "itemOutput": {
+    "item": "mochi_craft:bit_of_mochi"
+  },
+  "gasOutput": {
+    "amount": 5,
+    "gas": "mochi_craft__mochinium:mochi"
+  }
+}

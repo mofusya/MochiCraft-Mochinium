@@ -1,0 +1,16 @@
+{
+  "type": "mekanism:compressing",
+  "chemicalInput": {
+    "amount": 1,
+    "gas": "mochi_craft__mochinium:rice_trioxide"
+  },
+  "itemInput": {
+    "ingredient": {
+      "item": "mochi_craft:cooked_rice"
+    }
+  },
+  "output": {
+    "count": 2,
+    "item": "mochi_craft:mochi"
+  }
+}
